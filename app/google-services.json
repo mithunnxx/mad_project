@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025432693922",
+    "project_id": "smartfoodtracker-cffff",
+    "storage_bucket": "smartfoodtracker-cffff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025432693922:android:b5a83244131b95765cbbfb",
+        "android_client_info": {
+          "package_name": "com.example.smartfoodtrackingmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnANrVr6WF3dBk257auGkLbrVWiFBwb1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
